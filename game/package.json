@@ -1,0 +1,30 @@
+{
+  "name": "luxury-boutique-merge2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8800",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 8800",
+    "preview:lan": "vite preview --host --port 8800",
+    "deploy:cf": "npm run build && npx wrangler pages deploy dist --project-name luxury-boutique-demo",
+    "qa:static": "node qa/static_audit.mjs",
+    "qa:assets": "python3 qa/visual_and_asset_audit.py",
+    "qa:audio-dsp": "python3 qa/audio_dsp_audit.py",
+    "qa:economy": "node qa/economy_sim.mjs",
+    "qa:design": "node qa/design_and_narrative_audit.mjs",
+    "qa:playtest": "node qa/run_playtest.mjs",
+    "qa:extended": "node qa/run_extended_qa.mjs",
+    "qa:full": "node qa/run_full_suite.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "pixi.js": "^8.8.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.1"
+  }
+}

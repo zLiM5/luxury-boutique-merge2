@@ -1,0 +1,1113 @@
+[
+  {
+    "id": 0,
+    "actCode": "序幕",
+    "chapterNum": 0,
+    "chapter": "序幕 · 雨夜净身出户",
+    "title": "紫光灯手撕小三 20 万假爱马仕",
+    "teaser": "被净身出户第一天，小三竟背假包上门羞辱！",
+    "nextHook": "下集预告：手撕假名媛视频冲上 500 万热搜，破档口迎来大翻新！",
+    "sceneBg": "scenes/bg_shop1_ruin.webp",
+    "atmosphere": "rain",
+    "costStars": 0,
+    "rewardCash": 3000,
+    "rewardFans": 3200,
+    "unlockNote": "🔥 手撕假名媛冲上同城热搜，首波流量暴涨！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "sad",
+        "emote": "💔",
+        "text": "晚晚，周明轩把你扫地出门还霸占嫁妆……这破档口你先拿去落脚，别扛着！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔥",
+        "fx": "flash",
+        "text": "哭能值几个钱？他花光我的钱养小三，我就靠这双毒眼，把二奢做到他高攀不起！"
+      },
+      {
+        "side": "right",
+        "char": "villain_f",
+        "name": "白薇薇（绿茶小三）",
+        "mood": "smug",
+        "emote": "💅",
+        "fx": "shake",
+        "evidence": {
+          "asset": "evidence/ev_fake_birkin.png",
+          "title": "“20万专柜配货”橘色铂金包",
+          "subtitle": "白薇薇当众炫耀的“前夫赠礼”",
+          "badge": "自称 ¥200,000",
+          "badgeTone": "gold"
+        },
+        "text": "哟，林晚姐，离了婚就躲在城中村收破烂呀？明轩刚送我的 20 万爱马仕，借你开开眼~"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "✨",
+        "text": "呵，走线歪成贪吃蛇、皮面反塑料光……周明轩就拿这种货色哄你？",
+        "choices": [
+          {
+            "label": "🔥 毒舌回怼：20 万？你确定不是拼夕夕 9.9？",
+            "tone": "sharp",
+            "rewardFans": 800,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "fierce",
+              "emote": "🔥",
+              "text": "20 万？多打了四个零吧！你这油边涂得像指甲油，拼夕夕 9.9 包邮的？"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "villain_f",
+              "name": "白薇薇（绿茶小三）",
+              "mood": "smug",
+              "emote": "💢",
+              "fx": "shake",
+              "text": "你血口喷人！嫉妒疯了吧？明轩说这可是专柜配货才抱出来的限量款！"
+            }
+          },
+          {
+            "label": "👑 优雅碾压：真假别靠嘴，敢不敢让我照一照？",
+            "tone": "classy",
+            "rewardCash": 1500,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "confident",
+              "emote": "✨",
+              "text": "姐妹，真假不用靠嗓门比。我刚开的二奢店免费鉴真，敢不敢进灯下照一照？"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "villain_f",
+              "name": "白薇薇（绿茶小三）",
+              "mood": "smug",
+              "emote": "💅",
+              "text": "照就照！等会儿验出真品，你可别跪在门口求我给你介绍富婆客户~"
+            }
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔦",
+        "text": "围观的姐妹都把手机镜头凑近了——紫光灯一扫，真假立判！",
+        "uvScan": {
+          "prompt": "按住或点击紫光手电，扫出假爱马仕的致命破绽！",
+          "evidenceAsset": "evidence/ev_fake_birkin.png",
+          "evidenceTitle": "白薇薇的“20万爱马仕”",
+          "watermarkText": "拼夕夕 ¥9.9 包邮",
+          "stampText": "一眼假！",
+          "detailNote": "荧光剂严重超标 · 劣质压花皮 · 扣环刻字毛刺"
+        }
+      },
+      {
+        "side": "right",
+        "char": "villain_f",
+        "name": "白薇薇（绿茶小三）",
+        "mood": "panic",
+        "emote": "💦",
+        "fx": "shock",
+        "evidence": null,
+        "text": "不……不可能！！拼夕夕 9.9？！周明轩你个骗子！别拍了别拍了！！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "👑",
+        "fx": "sparkle",
+        "text": "假名媛社死逃跑，全网热搜到手——各位姐妹，林晚二奢店今日正式开张！"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "actCode": "1-1",
+    "chapterNum": 1,
+    "chapter": "第一章 · 净身出户的逆袭",
+    "title": "热搜爆火！破档口三选一焕新",
+    "teaser": "抖音播放破 500 万，门口排起长队，快翻新破档口！",
+    "nextHook": "下集预告：小店刚爆红，竟有神秘人故意拿假货上门碰瓷砸口碑！",
+    "sceneBg": "scenes/bg_shop1_ruin.webp",
+    "atmosphere": "spotlight",
+    "costStars": 2,
+    "rewardCash": 4000,
+    "rewardFans": 5000,
+    "unlockNote": "✨ 城中村档口焕然一新，进店客单价飙升！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "excited",
+        "emote": "✨",
+        "fx": "sparkle",
+        "text": "晚晚！！你手撕白薇薇假包的视频冲上 500 万播放了，门口姐妹排到巷子口啦！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "🔥",
+        "text": "流量接住了才叫本事。咱们这漏雨墙皮和破纸箱，怎么配得上姐妹们的顶奢？"
+      },
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "happy",
+        "emote": "✨",
+        "text": "我连夜找设计师出了 3 套爆改方案！快挑一套，让全城看看什么叫二奢排面！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "excited",
+        "emote": "👑",
+        "text": "说干就干！亲手敲定咱们第一家店的门面风格，开业大吉！"
+      }
+    ],
+    "decorOptions": [
+      {
+        "label": "奶油大理石网红风",
+        "subtitle": "暖金展柜 · 姐妹打卡首选",
+        "bg": "scenes/bg_bright_salon.webp",
+        "sign": "林晚 · 奶油轻奢买手店",
+        "theme": "cream"
+      },
+      {
+        "label": "复古港风中古屋",
+        "subtitle": "墨绿丝绒 · 胶片氛围拉满",
+        "bg": "scenes/bg_shop1_retro.webp",
+        "sign": "林晚 · 中古时光屋",
+        "theme": "retro"
+      },
+      {
+        "label": "香槟金江景顶奢阁",
+        "subtitle": "水晶暖光 · 顶奢质感进阶",
+        "bg": "scenes/bg_shop4_vip.webp",
+        "sign": "林晚 · 香槟顶奢阁",
+        "theme": "gold"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "actCode": "1-2",
+    "chapterNum": 1,
+    "chapter": "第一章 · 净身出户的逆袭",
+    "title": "同行下黑手？反手收服熟客圈",
+    "teaser": "刚翻新就有人故意拿假货碰瓷，林晚一眼看穿幕后黑手！",
+    "nextHook": "下集预告：全网千万粉丝毒舌打假网红顾言，拎着黑箱堵上门踢馆！",
+    "sceneBg": "__CURRENT_SHOP__",
+    "atmosphere": "none",
+    "costStars": 3,
+    "rewardCash": 6000,
+    "rewardFans": 6800,
+    "unlockNote": "💎 口碑飙升！同城贵妇圈开始主动找上门寄卖！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "sad",
+        "emote": "❗",
+        "fx": "shake",
+        "text": "不好了晚晚！刚有人在评论区带节奏，说咱们雇托儿演戏，店里卖的都是拼装货！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "✨",
+        "evidence": {
+          "asset": "items/item_fake_bag.png",
+          "title": "混进收货箱的“高仿暗雷”",
+          "subtitle": "同行故意塞进寄卖单的劣质假包",
+          "badge": "恶意碰瓷件",
+          "badgeTone": "purple"
+        },
+        "text": "我早就注意到这批货里混了假包刺客——同城几家黑心同行，这是急眼了。"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔥",
+        "text": "既然他们敢买水军黑我，今天我就用这只假包，给全网上一堂免费打假课！",
+        "choices": [
+          {
+            "label": "🔥 当场剪包毁假，直播立下“假一赔十”！",
+            "tone": "sharp",
+            "rewardFans": 1200,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "fierce",
+              "emote": "🔥",
+              "fx": "stamp",
+              "text": "当着所有姐妹的面销毁假货！林晚立誓：从我店里出去的包，假一赔十！"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "xiaoya",
+              "name": "闺蜜小雅",
+              "mood": "excited",
+              "emote": "✨",
+              "text": "卧槽评论区全炸了！黑粉秒变死忠粉，好多富婆私信要寄一整柜闲置过来！"
+            }
+          },
+          {
+            "label": "👑 晒出专业鉴真报告，反向科普圈粉！",
+            "tone": "classy",
+            "rewardCash": 2500,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "confident",
+              "emote": "✨",
+              "text": "针脚角度、五金倒角、芯片编码三条铁证全公开——专业面前，谣言不攻自破。"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "xiaoya",
+              "name": "闺蜜小雅",
+              "mood": "excited",
+              "emote": "👑",
+              "text": "太稳了晚晚！科普视频被疯转 10 万次，大家都在夸你是二奢界人形质检仪！"
+            }
+          }
+        ]
+      },
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "excited",
+        "emote": "❗",
+        "evidence": null,
+        "text": "等等晚晚！外面突然来了辆迈巴赫，下来个扛着直播支架的男人……好像是千万粉大网红顾言！"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "actCode": "1-3",
+    "chapterNum": 1,
+    "chapter": "第一章 · 净身出户的逆袭",
+    "title": "断章高潮：千万粉毒舌大神踢馆！",
+    "teaser": "毒舌打假顶流顾言带十万在线观众堵门挑衅，一场生死赌约！",
+    "nextHook": "第二章预告：百万级超高仿拼接中古包登场，3 秒赌局见真章！",
+    "sceneBg": "__CURRENT_SHOP__",
+    "atmosphere": "spotlight",
+    "costStars": 4,
+    "rewardCash": 8000,
+    "rewardFans": 12000,
+    "unlockNote": "🎬 第一章完结！已开启第二章【千万网红踢馆风云】！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "smirk",
+        "emote": "✨",
+        "fx": "shake",
+        "text": "就是这家靠剧本炒作的网红小店？我直播间十万观众正看着，敢不敢接我的踢馆局？"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "🔥",
+        "text": "原来是鉴真界毒舌顾老师。大驾光临蹭我的流量，出场费可不便宜哦。"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "confident",
+        "emote": "⚡",
+        "text": "少嘴硬！我黑箱里有三只百万级中古珍品，其中藏了一只连老行家都打眼的“拼接王”。"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "👑",
+        "fx": "flash",
+        "text": "行啊！三秒验出破绽，你给我当首席鉴定师；我验错了，招牌当场砸给你——敢赌吗？"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "smirk",
+        "emote": "🔥",
+        "text": "有点意思。全网录屏作证，明天十点，咱们验货台上见分晓！"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "actCode": "2-1",
+    "chapterNum": 2,
+    "chapter": "第二章 · 千万网红踢馆",
+    "title": "十万观众围观！百万拼接包设局",
+    "teaser": "顾言开播引爆全网，亮出真假皮料拼接的顶级障眼法！",
+    "nextHook": "下集预告：放大镜+紫光灯双管齐下，亲手揪出 0.2mm 致命破绽！",
+    "sceneBg": "scenes/bg_livestream_clean.webp",
+    "atmosphere": "live",
+    "costStars": 6,
+    "rewardCash": 10000,
+    "rewardFans": 18000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "confident",
+        "emote": "✨",
+        "evidence": {
+          "asset": "evidence/ev_splice_bag.png",
+          "title": "百万级中古老花“拼接王”",
+          "subtitle": "真包原皮拆件 + 高仿内胆重组",
+          "badge": "地狱级考题",
+          "badgeTone": "purple"
+        },
+        "text": "直播间十万家人们看好了！这只中古包皮料全是正品原厂皮，普通鉴定师连看十遍都得翻车。"
+      },
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "sad",
+        "emote": "💦",
+        "text": "晚晚，弹幕都在刷“老板娘要翻车了”，他拿真皮拼的包这也太阴险了吧！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "🔥",
+        "text": "皮料是真的又怎样？只要动过针脚换过五金，就逃不过胶水荧光和刻字公差。"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "smirk",
+        "emote": "⚡",
+        "text": "说得轻巧，镜头推近！林老板，请开始你的表演——倒计时三秒！"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "actCode": "2-2",
+    "chapterNum": 2,
+    "chapter": "第二章 · 千万网红踢馆",
+    "title": "三秒极限反杀！顾言当场破防",
+    "teaser": "当着十万直播观众，亲手扫出拼接包隐蔽破绽，反杀毒舌大神！",
+    "nextHook": "下集预告：顾言愿赌服输签下卖身契，线上抖音直播间盛大启航！",
+    "sceneBg": "scenes/bg_livestream_clean.webp",
+    "atmosphere": "live",
+    "costStars": 8,
+    "rewardCash": 12000,
+    "rewardFans": 28000,
+    "lines": [
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔦",
+        "text": "看好了顾老师——真正致命的破绽，藏在五金锁扣内侧的二次补胶线上！",
+        "uvScan": {
+          "prompt": "点击紫光鉴真仪，锁定拼接包五金接缝处的 0.2mm 破绽！",
+          "evidenceAsset": "evidence/ev_splice_bag.png",
+          "evidenceTitle": "顾言的“百万拼接中古包”",
+          "watermarkText": "0.2mm 刻字错位 · 二次补胶",
+          "stampText": "拼接假货！",
+          "detailNote": "原皮外壳拼装 · 内衬五金倒角偏差 0.2mm · 紫光显二次树脂胶"
+        }
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "shock",
+        "emote": "⚡",
+        "fx": "shock",
+        "evidence": null,
+        "text": "什么？！你没拆内衬就一眼看穿了 0.2 毫米五金刻字和二次油边配方？！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "👑",
+        "fx": "sparkle",
+        "text": "十万观众都录屏了哦，顾大师——刚才谁说输了就给我当首席鉴定师的？"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（千万粉打假网红）",
+        "mood": "shock",
+        "emote": "💦",
+        "text": "弹幕全在刷“神仙打架”……行，我顾言愿赌服输！这局我心服口服！"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "actCode": "2-3",
+    "chapterNum": 2,
+    "chapter": "第二章 · 千万网红踢馆",
+    "title": "收编首席大神！直播间全网爆单",
+    "teaser": "顾言正式入驻，双强联手开启百万粉丝抖音直播间！",
+    "nextHook": "第三章预告：暴雨深夜，落魄豪门千金蒙面捧来一只沾满红酒的喜马拉雅……",
+    "sceneBg": "__CURRENT_SHOP__",
+    "atmosphere": "spotlight",
+    "costStars": 11,
+    "rewardCash": 15000,
+    "rewardFans": 42000,
+    "unlockNote": "✨ 已全面解锁【线上抖音直播间】与【高阶店员招募大厅】！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "happy",
+        "emote": "✨",
+        "fx": "sparkle",
+        "text": "合同签好了。说实话，我在行业里跑了八年，头一回遇到眼力比我还毒的老板娘。"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "happy",
+        "emote": "👑",
+        "text": "有你的千万流量加我的鉴真翻新，咱们的线上抖音直播间，今晚就能冲上同城榜一！"
+      },
+      {
+        "side": "right",
+        "char": "anna",
+        "name": "安娜（巴黎归国高定买手）",
+        "mood": "happy",
+        "emote": "✨",
+        "text": "林老板，看了你直播间反杀太震撼了！我刚从巴黎皮具工坊回来，愿意加入你的团队！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "🔥",
+        "fx": "sparkle",
+        "text": "欢迎入伙！鉴真、高定、直播三剑合璧——等等，都十一点了，怎么还有人敲卷帘门？"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "actCode": "3-1",
+    "chapterNum": 3,
+    "chapter": "第三章 · 失踪的喜马拉雅",
+    "title": "深夜蒙面客：沾红酒渍的绝版孤品",
+    "teaser": "昔日豪门千金沈清欢含泪求助，绝版喜马拉雅命悬一线！",
+    "nextHook": "下集预告：黑心二奢巨头金老板带人砸场，扬言十万强抢百万孤品！",
+    "sceneBg": "__CURRENT_SHOP__",
+    "atmosphere": "rain",
+    "costStars": 14,
+    "rewardCash": 18000,
+    "rewardFans": 35000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "qinghuan",
+        "name": "沈清欢（落魄豪门千金）",
+        "mood": "sad",
+        "emote": "💔",
+        "text": "林老板求求你别关门……我家公司资金链断了，父亲急需手术费，只有你能救我了！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "❗",
+        "evidence": {
+          "asset": "evidence/ev_stained_himalaya.png",
+          "title": "红酒战损 · 绝版喜马拉雅鳄鱼皮",
+          "subtitle": "雾面尼罗鳄鱼皮正面被泼暗红酒渍",
+          "badge": "战损压价 ¥150,000",
+          "badgeTone": "red"
+        },
+        "text": "先别哭，把包拿给我看——天哪，竟然是满钻锁扣的绝版喜马拉雅鳄鱼皮！"
+      },
+      {
+        "side": "right",
+        "char": "qinghuan",
+        "name": "沈清欢（落魄豪门千金）",
+        "mood": "sad",
+        "emote": "💦",
+        "text": "这是妈妈留给我唯一的念想，可债主泼了红酒上去……别的店趁火打劫只肯给十五万。"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔥",
+        "text": "十五万？简直是明抢！鳄鱼皮单宁渍极难洗，但我和安娜连夜攻关，一定帮你翻新回百万级！"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "actCode": "3-2",
+    "chapterNum": 3,
+    "chapter": "第三章 · 失踪的喜马拉雅",
+    "title": "黑心巨头金老板带人砸场抢包！",
+    "teaser": "行业恶霸金老板上门强抢喜马拉雅，林晚硬核智斗反杀！",
+    "nextHook": "下集预告：红酒渍喜马拉雅奇迹焕新，直播拍卖冲破 150 万天价！",
+    "sceneBg": "__CURRENT_SHOP__",
+    "atmosphere": "spotlight",
+    "costStars": 18,
+    "rewardCash": 22000,
+    "rewardFans": 52000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "jin",
+        "name": "金老板（黑心二奢巨头）",
+        "mood": "sinister",
+        "emote": "💢",
+        "fx": "shake",
+        "text": "哟，好大的胆子！沈大小姐欠我的货，也轮得到你个城中村小档口插手？把包交出来！"
+      },
+      {
+        "side": "right",
+        "char": "qinghuan",
+        "name": "沈清欢（落魄豪门千金）",
+        "mood": "sad",
+        "emote": "💦",
+        "text": "金老板你别颠倒黑白！当初是你故意把红酒泼我包上，逼我低价签霸王合同的！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔥",
+        "text": "原来背后买水军黑我、又恶意泼酒压价的全是你！金老板，你以为今天能横着走出去？",
+        "choices": [
+          {
+            "label": "🔥 直播全程曝光，喊十万网友替你“验货”！",
+            "tone": "sharp",
+            "rewardFans": 1800,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "smirk",
+              "emote": "🔥",
+              "fx": "flash",
+              "text": "顾言，镜头切主位！金老板刚才威胁强抢的画面，已经同步推给三十万在线观众了~"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "jin",
+              "name": "金老板（黑心二奢巨头）",
+              "mood": "sinister",
+              "emote": "💦",
+              "fx": "shake",
+              "text": "你竟敢偷开直播？！快关掉！算你狠，这笔账咱们CBD走着瞧！"
+            }
+          },
+          {
+            "label": "👑 铁柱保安封门+律师函警告，合法硬刚！",
+            "tone": "classy",
+            "rewardCash": 4500,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（老板娘）",
+              "mood": "fierce",
+              "emote": "👑",
+              "fx": "stamp",
+              "text": "店里 4K 高清监控全录下来了，铁柱已经报警。金老板想上法治新闻头条吗？"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "jin",
+              "name": "金老板（黑心二奢巨头）",
+              "mood": "sinister",
+              "emote": "💢",
+              "fx": "shake",
+              "text": "哼，牙尖嘴利的小丫头片子！这行水深得很，我等着看你怎么收场！"
+            }
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "✨",
+        "text": "恶霸赶跑了！安娜，启动最高级别皮具护理台，今晚咱们把这只喜马拉雅救活！"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "actCode": "3-3",
+    "chapterNum": 3,
+    "chapter": "第三章 · 失踪的喜马拉雅",
+    "title": "奇迹翻新拍出天价！进军 CBD 分店",
+    "teaser": "战损喜马拉雅重现巅峰光泽，成交破 150 万，拿下 CBD 黄金铺位！",
+    "nextHook": "第四章预告：受邀豪门慈善拍卖晚宴，渣男前夫竟靠假百达翡丽行骗！",
+    "sceneBg": "scenes/bg_shop1_retro.webp",
+    "atmosphere": "spotlight",
+    "costStars": 22,
+    "rewardCash": 28000,
+    "rewardFans": 85000,
+    "unlockNote": "🏛️ 已解锁【分店 2：CBD 网红中古买手店】与【瑞士名表盒】！",
+    "lines": [
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "excited",
+        "emote": "✨",
+        "fx": "sparkle",
+        "evidence": {
+          "asset": "items/bag_11.png",
+          "compareFrom": "evidence/ev_stained_himalaya.png",
+          "title": "99新巅峰 · 喜马拉雅鳄鱼皮",
+          "subtitle": "红酒渍彻底祛除 · 满钻锁扣镜面抛光",
+          "badge": "落槌 ¥1,580,000",
+          "badgeTone": "green"
+        },
+        "text": "各位见证奇迹——低温酶解祛渍 + 法国雾面滋养，158 万成交落槌！"
+      },
+      {
+        "side": "right",
+        "char": "qinghuan",
+        "name": "沈清欢（豪门千金）",
+        "mood": "happy",
+        "emote": "✨",
+        "fx": "sparkle",
+        "text": "林姐，爸爸的手术费彻底稳了！为了报答你，我名下 CBD 最旺的独栋商铺低价转租给你！"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "happy",
+        "emote": "🔥",
+        "evidence": null,
+        "text": "CBD 网红中古买手店到手，瑞士名表供应链也打通了——全城名流圈都在递邀请函！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "👑",
+        "text": "巧了，下周豪门慈善拍卖晚宴，听说明轩那家新贸易公司也要去献宝？真让人期待呢。"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "actCode": "4-1",
+    "chapterNum": 4,
+    "chapter": "第四章 · 慈善拍卖会打假",
+    "title": "豪门晚宴重逢！渣男前夫炫耀假表",
+    "teaser": "周明轩摇身一变成“名表大鳄”，在晚宴当众羞辱林晚！",
+    "nextHook": "下集预告：聚光灯聚焦百达翡丽，亲手用芯片紫光仪当众撕开骗局！",
+    "sceneBg": "scenes/bg_auction_gala.webp",
+    "atmosphere": "gala",
+    "costStars": 26,
+    "rewardCash": 35000,
+    "rewardFans": 95000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（渣男前夫）",
+        "mood": "smug",
+        "emote": "💅",
+        "fx": "shake",
+        "text": "哟，林晚？开个破二手店还真混进豪门慈善晚宴了？保安怎么什么阿猫阿狗都放进来？"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "✨",
+        "text": "周总别紧张，我是沈小姐特邀的鉴宝顾问。倒是你，听说最近靠卖瑞士名表发了大财？"
+      },
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（渣男前夫）",
+        "mood": "smug",
+        "emote": "🔥",
+        "evidence": {
+          "asset": "evidence/ev_fake_patek.png",
+          "title": "“百万百达翡丽”蓝盘满钻腕表",
+          "subtitle": "周明轩当众献给王董的晚宴重礼",
+          "badge": "标价 ¥1,200,000",
+          "badgeTone": "gold"
+        },
+        "text": "那当然！我送王董这块满钻百达翡丽，够买你十家二手店！别在这丢人现眼了！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "⚡",
+        "text": "王董慢着！这表的表盘折射发灰、摆轮声音发涩——周明轩，你敢不敢让我现场验机芯？"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "actCode": "4-2",
+    "chapterNum": 4,
+    "chapter": "第四章 · 慈善拍卖会打假",
+    "title": "全场聚光灯！亲手拆穿华强北机芯",
+    "teaser": "当着全场名流与王董的面，扫描百达翡丽揭穿特大走私假表骗局！",
+    "nextHook": "下集预告：周明轩当场破产社死被架走，林晚进军顶奢名表高珠专营店！",
+    "sceneBg": "scenes/bg_auction_gala.webp",
+    "atmosphere": "gala",
+    "costStars": 30,
+    "rewardCash": 42000,
+    "rewardFans": 140000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（渣男前夫）",
+        "mood": "smug",
+        "emote": "💢",
+        "text": "林晚你疯了？！在王董的晚宴上污蔑我？我这可是瑞士日内瓦直飞的真货！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "🔦",
+        "text": "是不是日内瓦直飞，大屏幕连上芯片检测仪，让全场贵宾亲眼看个清楚！",
+        "uvScan": {
+          "prompt": "启动芯片鉴真扫描，揭穿“百万百达翡丽”底盖下的真相！",
+          "evidenceAsset": "evidence/ev_fake_patek.png",
+          "evidenceTitle": "周明轩送王董的“百达翡丽”",
+          "watermarkText": "华强北顶配机芯 · 成本 ¥380",
+          "stampText": "特大假表！",
+          "detailNote": "改装低端机芯 · 水钻粘胶反光 · 防伪芯片查无此号"
+        }
+      },
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（渣男前夫）",
+        "mood": "panic",
+        "emote": "💦",
+        "fx": "shock",
+        "evidence": null,
+        "text": "不……不可能！！大屏幕怎么投出华强北批次号了？！王董您听我解释，是仓库发错了！！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "smirk",
+        "emote": "👑",
+        "fx": "stamp",
+        "text": "发错了？连同你卖给贵妇团的十二块高仿表一起发错了？保安，帮王董报警吧。"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "actCode": "4-3",
+    "chapterNum": 4,
+    "chapter": "第四章 · 慈善拍卖会打假",
+    "title": "渣男破产！贵妇团力挺高珠名表店",
+    "teaser": "周明轩商业帝国崩塌，林晚顺势开出顶奢名表珠宝专营店！",
+    "nextHook": "第五章预告：终章开启！外滩顶楼江景沙龙落成，前夫与小三迎来最终结局！",
+    "sceneBg": "scenes/bg_shop3_watch.webp",
+    "atmosphere": "spotlight",
+    "costStars": 34,
+    "rewardCash": 50000,
+    "rewardFans": 180000,
+    "unlockNote": "💎 已解锁【分店 3：顶奢名表珠宝专营店】与【顶奢高珠保险箱】！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（渣男前夫）",
+        "mood": "panic",
+        "emote": "💔",
+        "fx": "shake",
+        "text": "林晚！你毁了我的公司！银行全来查封了……看在五年夫妻份上，求你放我一马……"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "fierce",
+        "emote": "👑",
+        "text": "当初雨夜把我赶出家门时，怎么没提五年夫妻？欠别人的债，自己慢慢还吧。"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "happy",
+        "emote": "✨",
+        "fx": "sparkle",
+        "text": "太解气了！王董和全场二十位贵妇全签了咱们的终身鉴宝顾问协议，名表高珠专营店直接爆单！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（老板娘）",
+        "mood": "confident",
+        "emote": "🔥",
+        "text": "名表高珠只是热身——下一站，把咱们的招牌挂到外滩最高楼，建全国顶奢私人沙龙！"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "actCode": "5-1",
+    "chapterNum": 5,
+    "chapter": "第五章 · 登顶二奢女王",
+    "title": "因果轮回！小三典当假货、前夫求复合",
+    "teaser": "曾经高傲的两人落魄上门，林晚用最优雅的方式彻底告别过去！",
+    "nextHook": "下集预告：外滩江景 VIP 私人沙龙璀璨亮灯，年度顶奢拍卖夜倒计时！",
+    "sceneBg": "scenes/bg_shop4_vip.webp",
+    "atmosphere": "gala",
+    "costStars": 38,
+    "rewardCash": 65000,
+    "rewardFans": 220000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "villain_f",
+        "name": "白薇薇（落魄假名媛）",
+        "mood": "panic",
+        "emote": "💦",
+        "text": "林……林总，我实在交不起房租了，这些明轩以前送的首饰，您随便给个几千块收了吧……"
+      },
+      {
+        "side": "right",
+        "char": "ex",
+        "name": "周明轩（落魄前夫）",
+        "mood": "panic",
+        "emote": "💔",
+        "text": "晚晚，我终于看清谁才是真心待我的！是我鬼迷心窍，咱们复婚重新开始好不好？"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（二奢女王）",
+        "mood": "smirk",
+        "emote": "👑",
+        "text": "真巧，一袋镀铜假首饰，配一个空心烂男人——在我这儿，两样都过不了初检。",
+        "choices": [
+          {
+            "label": "🔥 霸气送客：旧爱如假货，姐从来不回收！",
+            "tone": "sharp",
+            "rewardFans": 2500,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（二奢女王）",
+              "mood": "fierce",
+              "emote": "🔥",
+              "fx": "stamp",
+              "text": "我们店只收真品孤品，不收假货和垃圾。保安，请两位出去，别脏了外滩的红毯。"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "ex",
+              "name": "周明轩（落魄前夫）",
+              "mood": "panic",
+              "emote": "💦",
+              "fx": "shake",
+              "text": "晚晚……我真的知道错了……（两人灰溜溜被保安礼貌请出大门）"
+            }
+          },
+          {
+            "label": "👑 格局碾压：各自安好，咱们早已不在同一层楼",
+            "tone": "classy",
+            "rewardCash": 8000,
+            "replyLine": {
+              "side": "left",
+              "char": "boss",
+              "name": "林晚（二奢女王）",
+              "mood": "confident",
+              "emote": "👑",
+              "fx": "sparkle",
+              "text": "不必复婚，也别再演苦情戏。谢谢你们当初把我推向低谷，才成就今天站在外滩顶楼的我。"
+            },
+            "reactionLine": {
+              "side": "right",
+              "char": "villain_f",
+              "name": "白薇薇（落魄假名媛）",
+              "mood": "panic",
+              "emote": "💔",
+              "text": "我们……真的再也高攀不起了……（羞愧低头，彻底消失在人群中）"
+            }
+          }
+        ]
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（二奢女王）",
+        "mood": "confident",
+        "emote": "✨",
+        "text": "过往彻底翻篇。顾言，通知全员——准备迎接外滩顶奢拍卖之夜！"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "actCode": "5-2",
+    "chapterNum": 5,
+    "chapter": "第五章 · 登顶二奢女王",
+    "title": "群星荟萃！外滩千万粉丝年度盛典",
+    "teaser": "顾言、安娜、沈清欢、小雅齐聚江景沙龙，年度孤品专场启幕！",
+    "nextHook": "最终幕预告：实时成交额冲刺 1 个亿！加冕全国二奢女王！",
+    "sceneBg": "scenes/bg_shop4_vip.webp",
+    "atmosphere": "gala",
+    "costStars": 44,
+    "rewardCash": 85000,
+    "rewardFans": 360000,
+    "lines": [
+      {
+        "side": "right",
+        "char": "xiaoya",
+        "name": "闺蜜小雅",
+        "mood": "excited",
+        "emote": "✨",
+        "fx": "flash",
+        "text": "晚晚你看窗外陆家嘴的霓虹！谁能想到半年前，咱们还在十平米破档口啃面包呢！"
+      },
+      {
+        "side": "right",
+        "char": "qinghuan",
+        "name": "沈清欢（豪门闺蜜）",
+        "mood": "happy",
+        "emote": "👑",
+        "text": "今晚沪上顶奢藏家全到齐了！大家认的不是招牌，是林晚亲手验过的金字口碑！"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "happy",
+        "emote": "🔥",
+        "text": "线上直播间同时在线人数突破 100 万！老板娘，所有孤品珍宝均已就位，请你开槌！"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（二奢女王）",
+        "mood": "fierce",
+        "emote": "👑",
+        "fx": "flash",
+        "text": "灯光全开！让全网看看，中国女孩打造的二奢商业帝国，到底有多耀眼！"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "actCode": "5-3",
+    "chapterNum": 5,
+    "chapter": "第五章 · 登顶二奢女王",
+    "title": "大结局：外滩破亿之夜，加冕女王！",
+    "teaser": "单晚破亿登顶全网热搜第一，开启全球顶级奢侈品巡展传奇！",
+    "sceneBg": "scenes/bg_shop4_vip.webp",
+    "atmosphere": "gala",
+    "costStars": 50,
+    "rewardCash": 120000,
+    "rewardFans": 1000000,
+    "unlockNote": "🌃 已加冕【全国二奢女王】！外滩 VIP 沙龙全线贯通，欢迎重温任意剧集！",
+    "lines": [
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "excited",
+        "emote": "🔥",
+        "fx": "sparkle",
+        "text": "破亿了！！外滩 VIP 私人沙龙专场成交额突破 1.2 亿！全网热搜稳居第一！！"
+      },
+      {
+        "side": "right",
+        "char": "anna",
+        "name": "安娜（高定总监）",
+        "mood": "happy",
+        "emote": "✨",
+        "text": "巴黎和米兰的百年拍卖行都发来了全球巡展合作邀请！我们做到世界级了！"
+      },
+      {
+        "side": "right",
+        "char": "guyan",
+        "name": "顾言（首席鉴定师）",
+        "mood": "happy",
+        "emote": "✨",
+        "text": "话说老板娘……当初签的那份首席鉴定师合同，我能申请续约一辈子吗？"
+      },
+      {
+        "side": "left",
+        "char": "boss",
+        "name": "林晚（二奢女王）",
+        "mood": "happy",
+        "emote": "👑",
+        "fx": "sparkle",
+        "text": "看你表现咯~ 敬所有不被定义的大女主！这只是我们全球二奢帝国的新起点！"
+      }
+    ]
+  }
+]

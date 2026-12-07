@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #3b200d;
+  touch-action: none;
+}
+
+body {
+  background: radial-gradient(circle at top, #3d2211, #140a04);
+  font-family: "Nunito", "Noto Sans SC", "Hiragino Sans GB", "PingFang SC", sans-serif;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* 桌面端默认按 iPhone 17 标准逻辑分辨率 402x874 (19.56:9) 居中预览 */
+#phone-shell {
+  width: min(100vw, 402px, calc(100dvh * 402 / 874));
+  height: min(100dvh, 874px, calc(100vw * 874 / 402));
+  aspect-ratio: 402 / 874;
+  background: #3b200d;
+  border-radius: 36px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.68), inset 0 0 0 2.5px rgba(243, 200, 116, 0.55);
+  position: relative;
+  overflow: hidden;
+}
+
+/* 移动端（含 iPhone 17 402x874 / Plus / Pro Max 与 PWA standalone）全屏铺满，消除底部留白与 100vh 偏差 */
+@media (max-width: 520px), (display-mode: standalone), (hover: none) and (pointer: coarse) and (max-width: 600px) {
+  html,
+  body {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: #3b200d;
+  }
+
+  #phone-shell {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: auto;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+#pixi-board-host {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.ios-install-tip {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 14px;
+  background: rgba(38, 18, 7, 0.94);
+  border: 1.5px solid #f2be57;
+  color: #fff5dc;
+  font-size: 11.5px;
+  font-weight: 800;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+.ios-install-tip-text b {
+  color: #ffd778;
+}
+
+.ios-install-tip-close {
+  border: none;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffe8b0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+  flex-shrink: 0;
+}

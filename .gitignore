@@ -1,0 +1,38 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Node & Build artifacts
+node_modules/
+dist/
+game/dist/
+game/dist.zip
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# QA runtime artifacts & local visual baselines
+game/qa/runs/
+game/qa/golden/
+
+# Local raw art sources & early prototype (production assets live in game/public/assets/)
+game/raw_assets/
+prototype/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key

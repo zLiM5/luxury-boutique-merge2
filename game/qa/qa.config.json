@@ -1,0 +1,33 @@
+{
+  "projectName": "luxury-boutique-merge2",
+  "maturityTier": "T2",
+  "safeArea": {
+    "includeFileSuffixes": ["View.ts", "Stage.ts", "Minigame.ts", "Overlay.ts", "Layout.ts"],
+    "excludeFiles": []
+  },
+  "designSystem": {
+    "fontAllowedTokens": ["FONT_STACK", "UI_FONT_STACK", "Nunito"],
+    "bareGraphicsExemptPrefixes": [
+      "src/core/UiFactory.ts",
+      "src/board/BoardSkinBaker.ts",
+      "src/qa/"
+    ],
+    "forbidAbsoluteAssetPaths": true
+  },
+  "platformIsolation": {
+    "allowedRawApiFiles": [
+      "src/sdk/PlatformAdapter.ts",
+      "src/audio/SoundManager.ts",
+      "src/pwa.ts"
+    ],
+    "allowedRawApiPrefixes": ["src/qa/"]
+  },
+  "narrative": {
+    "maxLineLength": 95
+  },
+  "packageBudget": {
+    "maxTotalMB": 20,
+    "maxMainMB": 4,
+    "subpackageAssetDirs": ["audio", "scenes", "chars", "items"]
+  }
+}

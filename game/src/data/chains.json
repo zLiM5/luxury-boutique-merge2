@@ -1,0 +1,117 @@
+{
+  "generators": [
+    {
+      "id": "gen_bag",
+      "name": "二奢进货箱",
+      "asset": "items/gen_bag.png",
+      "emoji": "📦",
+      "unlockBranch": "b1",
+      "mainChain": "bag",
+      "subChain": "acc",
+      "subChance": 0.16,
+      "fakeEvery": 14,
+      "desc": "消耗 1 体力产出经典名包（概率伴生奢品丝巾，偶尔混入紫光假货）"
+    },
+    {
+      "id": "gen_shoe",
+      "name": "高定鞋履箱",
+      "asset": "items/gen_shoe.png",
+      "emoji": "👠",
+      "unlockBranch": "b1",
+      "mainChain": "shoe",
+      "subChain": "perf",
+      "subChance": 0.18,
+      "fakeEvery": 0,
+      "desc": "消耗 1 体力产出奢品高定鞋履（概率伴生高定香氛）"
+    },
+    {
+      "id": "gen_watch",
+      "name": "瑞士名表盒",
+      "asset": "items/gen_watch.png",
+      "emoji": "⌚",
+      "unlockBranch": "b2",
+      "mainChain": "watch",
+      "subChain": null,
+      "subChance": 0,
+      "fakeEvery": 18,
+      "desc": "CBD 分店解锁！消耗 1 体力产出瑞士名表链单品"
+    },
+    {
+      "id": "gen_jewelry",
+      "name": "顶奢高珠保险箱",
+      "asset": "items/gen_jewelry.png",
+      "emoji": "💎",
+      "unlockBranch": "b3",
+      "mainChain": "jewel",
+      "subChain": null,
+      "subChance": 0,
+      "fakeEvery": 20,
+      "desc": "名表珠宝店解锁！消耗 1 体力产出璀璨高珠链单品"
+    }
+  ],
+  "chains": {
+    "bag": [
+      { "lv": 1, "name": "帆布防尘袋", "asset": "items/bag_01.png", "emoji": "🛍️", "val": 600 },
+      { "lv": 2, "name": "轻奢卡包", "asset": "items/bag_02.png", "emoji": "👛", "val": 1400 },
+      { "lv": 3, "name": "蔻驰小托特", "asset": "items/bag_03.png", "emoji": "👜", "val": 3200 },
+      { "lv": 4, "name": "普拉哒腋下包", "asset": "items/bag_04.png", "emoji": "👝", "val": 7500 },
+      { "lv": 5, "name": "驴牌老花水桶", "asset": "items/bag_05.png", "emoji": "🎒", "val": 16000 },
+      { "lv": 6, "name": "圣罗兰邮差包", "asset": "items/bag_06.png", "emoji": "💼", "val": 34000 },
+      { "lv": 7, "name": "迪奥戴妃五格", "asset": "items/bag_07.png", "emoji": "🎀", "val": 72000 },
+      { "lv": 8, "name": "香奶奶CF黑金", "asset": "items/bag_08.png", "emoji": "🖤", "val": 150000 },
+      { "lv": 9, "name": "爱马士金棕凯莉", "asset": "items/bag_09.png", "emoji": "🧡", "val": 320000 },
+      { "lv": 10, "name": "大象灰铂金包", "asset": "items/bag_10.png", "emoji": "🩶", "val": 680000 },
+      { "lv": 11, "name": "喜马拉雅鳄鱼皮", "asset": "items/bag_11.png", "emoji": "👑", "val": 1500000 }
+    ],
+    "acc": [
+      { "lv": 1, "name": "丝带包装结", "asset": "items/acc_01.png", "emoji": "🎀", "val": 500 },
+      { "lv": 2, "name": "印花Twilly丝巾", "asset": "items/acc_02.png", "emoji": "🧣", "val": 1200 },
+      { "lv": 3, "name": "羊绒披肩", "asset": "items/acc_03.png", "emoji": "🧥", "val": 2800 },
+      { "lv": 4, "name": "珍珠胸针", "asset": "items/acc_04.png", "emoji": "🦪", "val": 6400 },
+      { "lv": 5, "name": "复古金耳夹", "asset": "items/acc_05.png", "emoji": "✨", "val": 14500 },
+      { "lv": 6, "name": "限量丝绸礼盒", "asset": "items/acc_06.png", "emoji": "🎁", "val": 32000 }
+    ],
+    "shoe": [
+      { "lv": 1, "name": "缎带防尘鞋袋", "asset": "items/shoe_01.png", "emoji": "🎀", "val": 500 },
+      { "lv": 2, "name": "奢牌小白鞋", "asset": "items/shoe_02.png", "emoji": "👟", "val": 1100 },
+      { "lv": 3, "name": "巴黎复古老爹鞋", "asset": "items/shoe_03.png", "emoji": "🥾", "val": 2600 },
+      { "lv": 4, "name": "双色芭蕾平底鞋", "asset": "items/shoe_04.png", "emoji": "🥿", "val": 5800 },
+      { "lv": 5, "name": "铆钉猫跟鞋", "asset": "items/shoe_05.png", "emoji": "👡", "val": 13000 },
+      { "lv": 6, "name": "水晶方扣钻鞋", "asset": "items/shoe_06.png", "emoji": "💎", "val": 28000 },
+      { "lv": 7, "name": "漆皮红底恨天高", "asset": "items/shoe_07.png", "emoji": "👠", "val": 62000 },
+      { "lv": 8, "name": "高定满钻水晶鞋", "asset": "items/shoe_08.png", "emoji": "👑", "val": 135000 }
+    ],
+    "perf": [
+      { "lv": 1, "name": "试香纸条", "asset": "items/perf_01.png", "emoji": "📄", "val": 600 },
+      { "lv": 2, "name": "Q版香氛小样", "asset": "items/perf_02.png", "emoji": "🧪", "val": 1400 },
+      { "lv": 3, "name": "玫瑰淡香精", "asset": "items/perf_03.png", "emoji": "🌹", "val": 3200 },
+      { "lv": 4, "name": "鎏金沙龙香水", "asset": "items/perf_04.png", "emoji": "🍾", "val": 7500 },
+      { "lv": 5, "name": "水晶扩香石", "asset": "items/perf_05.png", "emoji": "🔮", "val": 16800 },
+      { "lv": 6, "name": "典藏香氛礼盒", "asset": "items/perf_06.png", "emoji": "💐", "val": 38000 }
+    ],
+    "watch": [
+      { "lv": 1, "name": "精钢表带", "asset": "items/watch_01.png", "emoji": "🔗", "val": 1200 },
+      { "lv": 2, "name": "机械机芯", "asset": "items/watch_02.png", "emoji": "⚙️", "val": 2600 },
+      { "lv": 3, "name": "轻奢石英表", "asset": "items/watch_03.png", "emoji": "⌚", "val": 5800 },
+      { "lv": 4, "name": "浪琴名匠", "asset": "items/watch_04.png", "emoji": "🕰️", "val": 13000 },
+      { "lv": 5, "name": "欧米茄海马", "asset": "items/watch_05.png", "emoji": "🌊", "val": 28000 },
+      { "lv": 6, "name": "卡地亚蓝气球", "asset": "items/watch_06.png", "emoji": "🎈", "val": 62000 },
+      { "lv": 7, "name": "劳力仕日志型", "asset": "items/watch_07.png", "emoji": "⏱️", "val": 135000 },
+      { "lv": 8, "name": "劳力仕绿水鬼", "asset": "items/watch_08.png", "emoji": "💚", "val": 290000 },
+      { "lv": 9, "name": "彩虹迪通拿", "asset": "items/watch_09.png", "emoji": "🌈", "val": 680000 },
+      { "lv": 10, "name": "百达翡丽鹦鹉螺", "asset": "items/watch_10.png", "emoji": "👑", "val": 1600000 }
+    ],
+    "jewel": [
+      { "lv": 1, "name": "碎钻原石", "asset": "items/jewel_01.png", "emoji": "🪨", "val": 1800 },
+      { "lv": 2, "name": "银质素圈", "asset": "items/jewel_02.png", "emoji": "⭕", "val": 4000 },
+      { "lv": 3, "name": "宝格丽红绳", "asset": "items/jewel_03.png", "emoji": "🔴", "val": 9000 },
+      { "lv": 4, "name": "四叶草手链", "asset": "items/jewel_04.png", "emoji": "🍀", "val": 21000 },
+      { "lv": 5, "name": "钉子金手镯", "asset": "items/jewel_05.png", "emoji": "💛", "val": 48000 },
+      { "lv": 6, "name": "满钻锁骨链", "asset": "items/jewel_06.png", "emoji": "📿", "val": 110000 },
+      { "lv": 7, "name": "祖母绿耳坠", "asset": "items/jewel_07.png", "emoji": "💚", "val": 240000 },
+      { "lv": 8, "name": "鸽血红钻戒", "asset": "items/jewel_08.png", "emoji": "💍", "val": 520000 },
+      { "lv": 9, "name": "皇家蓝宝项链", "asset": "items/jewel_09.png", "emoji": "💠", "val": 1100000 },
+      { "lv": 10, "name": "女皇加冕皇冠", "asset": "items/jewel_10.png", "emoji": "👑", "val": 2500000 }
+    ]
+  }
+}

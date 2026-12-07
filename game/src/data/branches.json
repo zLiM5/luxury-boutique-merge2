@@ -1,0 +1,42 @@
+[
+  {
+    "id": "b1",
+    "name": "城中村烟火档口",
+    "emoji": "🏪",
+    "bg": "scenes/bg_shop1_ruin.webp",
+    "cost": 0,
+    "ratePerHour": 120,
+    "unlockGen": "gen_bag",
+    "desc": "创业起点 · 主营经典名包与高定鞋履"
+  },
+  {
+    "id": "b2",
+    "name": "CBD 网红中古买手店",
+    "emoji": "🏛️",
+    "bg": "scenes/bg_shop2_cbd.webp",
+    "cost": 150000,
+    "ratePerHour": 450,
+    "unlockGen": "gen_watch",
+    "desc": "解锁【瑞士名表盒】生成器 · 离线收益暴涨"
+  },
+  {
+    "id": "b3",
+    "name": "顶奢名表珠宝专营店",
+    "emoji": "💎",
+    "bg": "scenes/bg_shop3_watch.webp",
+    "cost": 650000,
+    "ratePerHour": 1400,
+    "unlockGen": "gen_jewelry",
+    "desc": "解锁【顶奢高珠保险箱】生成器 · 千万级客流"
+  },
+  {
+    "id": "b4",
+    "name": "外滩江景 VIP 私人沙龙",
+    "emoji": "🌃",
+    "bg": "scenes/bg_shop4_vip.webp",
+    "cost": 2500000,
+    "ratePerHour": 3500,
+    "unlockGen": null,
+    "desc": "全国二奢女王巅峰会所 · 全球孤品拍卖"
+  }
+]
